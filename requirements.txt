@@ -1,0 +1,6 @@
+streamlit
+PyMuPDF
+openai
+Pillow
+requests
+re
