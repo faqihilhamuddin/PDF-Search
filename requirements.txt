@@ -3,4 +3,4 @@ PyMuPDF
 openai
 Pillow
 requests
-re
+
